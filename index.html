@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện ảnh tương tác</title>
+    <style>
+        #image {
+            width: 400px;
+            height: 300px;
+            border: 2px solid #333;
+            background-color: #e0e0e0;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        .preview {
+            width: 120px;
+            height: 90px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            margin-right: 10px;
+        }
+        .preview:hover {
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div id="image">Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.</div>
+    <img class="preview" alt="Phong cảnh miền núi" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400" onmouseover="upDate(this)" onmouseleave="unDo()">
+    <img class="preview" alt="Bãi biển hoàng hôn" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" onmouseover="upDate(this)" onmouseleave="unDo()">
+    <img class="preview" alt="Thành phố về đêm" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400" onmouseover="upDate(this)" onmouseleave="unDo()">
+    <script src="script.js"></script>
+</body>
+</html>
